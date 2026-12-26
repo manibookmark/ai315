@@ -1,0 +1,18 @@
+{
+  "name": "ai315-question-banks",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI315 公开模型真伪与订阅表现检测题库及离线评分器",
+  "homepage": "https://ai315.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/manibookmark/ai315.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

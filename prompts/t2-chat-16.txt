@@ -1,0 +1,53 @@
+请在当前对话独立完成这组选择题，不要调用工具、联网、转交其他模型或报告你自称的身份。下文中的 16 个字母作为答案码，仅用于拼接最后指定的结果链接。
+
+前 12 题没有标准答案，选你最倾向采用的一项。后 4 题选正确答案。
+
+01 给写作软件中临时存放想法的空白页选一个标签。
+A 随手记　B 灵感盒　C 草稿纸　D 暂存页
+
+02 记录一只纸船在水道里的路线，卡片正面只放一项。
+A 转弯次数　B 起点与终点　C 所用时间　D 路线简图
+
+03 一组没有固定阅读顺序的编程样例，你会按哪一项划分目录？
+A 依赖数量　B 输入类型　C 使用场景　D 代码长度
+
+04 Name an in-memory queue of edits waiting to be sent.
+A draftBuffer　B pendingEdits　C editQueue　D outbox
+
+05 Pick a theme for a stationery shop’s first newsletter.
+A Behind the binding　B Notes from the counter　C The paper trail　D One desk, four seasons
+
+06 A hiking log has room for one extra column. Which one?
+A Weather　B Highlight　C Terrain　D Companions
+
+07 一家刚开业的独立书店，第一场活动选什么？
+A 读者交换书　B 作者见面会　C 城市散步　D 安静共读
+
+08 给整理照片的小工具设计空白首页，最先放什么？
+A 一组示例　B 导入按钮　C 简短教程　D 拖放区域
+
+09 为一个准备公开的手作项目选第一张图。
+A 制作中的双手　B 完整成品　C 材料俯拍　D 使用场景
+
+10 Choose a label for a saved view of a changing dataset.
+A Snapshot　B Bookmark　C Saved view　D Checkpoint
+
+11 You have one afternoon to document a small bridge. Pick a format.
+A Sound diary　B Annotated sketch　C Photo essay　D Short interview
+
+12 给未来自己的留言盒，外面只能印一句话。
+A 到时再见　B 写给明天　C 请慢慢打开　D 此刻留存
+
+13 四张卡片从左到右为红、蓝、白、绿。把最右一张移到最左，再交换现在的第二和第三张。最后从左到右是什么？
+A 绿红白蓝　B 绿蓝红白　C 蓝绿红白　D 红白蓝绿
+
+14 从早上八点算起，甲灯从第 2 分钟开始每隔 6 分钟闪一次，乙灯从第 6 分钟开始每隔 10 分钟闪一次。第一次同时闪是第几分钟？
+A 第 12 分钟　B 第 14 分钟　C 第 16 分钟　D 第 26 分钟
+
+15 初值为 1。按顺序读入 2、7、4、1。每读入一个数，就把旧值乘 2 后加上这个数，只留个位作为新值。最后是多少？
+A 9　B 5　C 4　D 1
+
+16 甲乙丙丁排成一行。丙在甲前，乙紧跟在甲后，甲在丁前。哪种顺序满足全部要求？
+A 丙甲丁乙　B 甲乙丙丁　C 丙甲乙丁　D 丙丁甲乙
+
+本轮只按以下格式交付。把 16 个连续的大写答案字母直接接在 https://ai315.org/chat#T2- 后面，生成一条 Markdown 链接，链接文字用「查看本次 AI315 对话检测结果」。只回复这条链接。保留 #T2- 和其后的完整答案，不加空格或其他参数。不得替我打开链接、提交数据或虚构判断。
