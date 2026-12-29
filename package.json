@@ -8,7 +8,7 @@
     "type": "git",
     "url": "https://github.com/manibookmark/ai315.git"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.14.0"
   },

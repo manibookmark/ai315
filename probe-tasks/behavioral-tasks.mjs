@@ -1,5 +1,5 @@
 // AI315 Probe 原创行为偏好对照题库（6 道中英文多选题 × 4 轮选项位置轮换）
-// Standalone question-bank export extracted from AI315 Probe (MIT License).
+// Standalone question-bank export extracted from AI315 Probe (MITNC-1.1 License).
 
 export const BEHAVIORAL_TASKS = Object.freeze([
   ['tab', '写作工具里有一页临时保存灵感的空白页，你会给它取哪个标签？',

@@ -42,5 +42,5 @@ npm test
 
 ## 开源许可
 
-- 本仓库中 AI315 原创题库、评分器与文档采用 [MIT License](LICENSE)。
+- 本仓库中 AI315 原创题库、评分器与文档采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（SPDX: `LicenseRef-MITNC-1.1`）。
 - F1 模块中内嵌的第三方离线推理库与参数保留原始 MIT 许可与版权声明，详见 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)、[fingerprint/dubias/LICENSE](fingerprint/dubias/LICENSE) 及 [fingerprint/modeltrace/LICENSE](fingerprint/modeltrace/LICENSE)。
